@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Barbearia Imperadores da Navalha – O estilo premium que você merece em Curitiba. Cortes, barba e muito mais. Agende agora pelo WhatsApp." />
+  <meta name="keywords" content="barbearia curitiba, corte masculino curitiba, barba curitiba, imperadores da navalha, barbearia cidade industrial" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta property="og:title" content="Barbearia Imperadores da Navalha" />
+  <meta property="og:description" content="Experiência premium em Curitiba. Agende pelo WhatsApp." />
+  <meta property="og:type" content="website" />
+  <title>Barbearia Imperadores da Navalha | Curitiba - PR</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a0a0a'/><text y='75' x='10' font-size='75' fill='%23C9A84C'>✂</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== FLOATING WHATSAPP ===== -->
+  <a href="https://wa.me/5541999598379?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20horário." 
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span>Agendar Agora</span>
+  </a>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <div class="logo-text">
+          <span class="logo-main">Imperadores</span>
+          <span class="logo-sub">da Navalha</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#servicos" class="nav-link">Serviços</a></li>
+        <li><a href="#galeria" class="nav-link">Galeria</a></li>
+        <li><a href="#depoimentos" class="nav-link">Clientes</a></li>
+        <li><a href="#localizacao" class="nav-link">Localização</a></li>
+        <li>
+          <a href="https://wa.me/5541999598379?text=Olá!%20Gostaria%20de%20agendar." 
+             class="nav-cta" target="_blank" rel="noopener">Agendar</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow hero-glow--gold"></div>
+      <div class="hero-glow hero-glow--red"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-line"></span>
+        <span>Curitiba — PR</span>
+        <span class="badge-line"></span>
+      </div>
+      <h1 class="hero-title reveal reveal--delay-1">
+        Seu estilo<br />
+        <em>começa aqui.</em>
+      </h1>
+      <p class="hero-subtitle reveal reveal--delay-2">
+        Arte, precisão e elegância em cada navalha.<br />
+        Porque um imperador merece o melhor tratamento.
+      </p>
+      <div class="hero-actions reveal reveal--delay-3">
+        <a href="https://wa.me/5541999598379?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20horário." 
+           class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="#servicos" class="btn btn--ghost btn--lg">Ver Serviços</a>
+      </div>
+      <div class="hero-stats reveal reveal--delay-4">
+        <div class="stat">
+          <span class="stat-number">8+</span>
+          <span class="stat-label">Anos de Experiência</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">5k+</span>
+          <span class="stat-label">Clientes Satisfeitos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Satisfação Garantida</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Role para baixo</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section class="sobre section" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-visual">
+          <div class="sobre-card-main">
+            <div class="sobre-icon-wrap">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="sobre-svg">
+                <path d="M8 56 L56 8" stroke="#C9A84C" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M8 8 L24 24 L20 28 L8 8Z" fill="#C9A84C" opacity="0.8"/>
+                <path d="M56 56 L40 40 L44 36 L56 56Z" fill="#C9A84C" opacity="0.8"/>
+                <circle cx="32" cy="32" r="6" stroke="#C9A84C" stroke-width="2"/>
+                <path d="M20 44 Q32 38 44 44" stroke="#8B1A1A" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+          </div>
+          <div class="sobre-card-accent">
+            <div class="sobre-badge-year">
+              <span class="year-num">2016</span>
+              <span class="year-text">Fundada em</span>
+            </div>
+          </div>
+          <div class="sobre-ornament sobre-ornament--tl">✦</div>
+          <div class="sobre-ornament sobre-ornament--br">✦</div>
+        </div>
+        <div class="sobre-content">
+          <div class="section-tag">Nossa História</div>
+          <h2 class="section-title">Tradição que <em>transforma</em></h2>
+          <p class="sobre-text">
+            Na <strong>Barbearia Imperadores da Navalha</strong>, cada cliente é tratado com a excelência que merece. 
+            Fundada com a missão de elevar o padrão do cuidado masculino em Curitiba, somos referência em cortes 
+            precisos, barba impecável e uma experiência verdadeiramente premium.
+          </p>
+          <p class="sobre-text">
+            Nosso ambiente foi pensado para oferecer conforto, sofisticação e um atendimento personalizado. 
+            Profissionais experientes, produtos de alta qualidade e uma atmosfera única fazem de cada visita 
+            muito mais do que um simples corte — é um ritual de cuidado.
+          </p>
+          <div class="sobre-pillars">
+            <div class="pillar">
+              <span class="pillar-icon">⚡</span>
+              <span class="pillar-text">Precisão Artística</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">👑</span>
+              <span class="pillar-text">Experiência Premium</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">🛡</span>
+              <span class="pillar-text">Profissionais Experientes</span>
+            </div>
+          </div>
+          <a href="https://wa.me/5541999598379?text=Quero%20conhecer%20a%20barbearia%20e%20agendar%20uma%20visita!" 
+             class="btn btn--primary" target="_blank" rel="noopener">Agendar Minha Visita</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVIÇOS ===== -->
+  <section class="servicos section" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">O que oferecemos</div>
+        <h2 class="section-title">Serviços <em>Exclusivos</em></h2>
+        <p class="section-desc">Do corte clássico ao acabamento perfeito, temos tudo que você precisa para sair impecável.</p>
+      </div>
+      <div class="servicos-grid">
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6 L24 42M12 18 L36 18" stroke="#C9A84C" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="30" r="8" stroke="#C9A84C" stroke-width="2"/><path d="M16 30 Q24 24 32 30" stroke="#8B1A1A" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <div class="servico-info">
+            <h3 class="servico-nome">Corte Masculino</h3>
+            <p class="servico-desc">Corte personalizado com finalização profissional e lavagem incluída.</p>
+            <span class="servico-preco">A partir de R$ 45</span>
+          </div>
+          <a href="https://wa.me/5541999598379?text=Quero%20agendar%20um%20Corte%20Masculino!" 
+             class="btn btn--service" target="_blank" rel="noopener">Agendar</a>
+        </div>
+
+        <div class="servico-card servico-card--featured">
+          <div class="servico-badge">Popular</div>
+          <div class="servico-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M12 20 Q24 12 36 20 Q36 36 24 40 Q12 36 12 20Z" stroke="#C9A84C" stroke-width="2" fill="none"/><path d="M18 26 Q24 30 30 26" stroke="#8B1A1A" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="20" cy="22" r="2" fill="#C9A84C"/><circle cx="28" cy="22" r="2" fill="#C9A84C"/></svg>
+          </div>
+          <div class="servico-info">
+            <h3 class="servico-nome">Barba</h3>
+            <p class="servico-desc">Modelagem, hidratação e acabamento com navalha para uma barba impecável.</p>
+            <span class="servico-preco">A partir de R$ 35</span>
+          </div>
+          <a href="https://wa.me/5541999598379?text=Quero%20agendar%20um%20serviço%20de%20Barba!" 
+             class="btn btn--primary" target="_blank" rel="noopener">Agendar</a>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="8" width="28" height="20" rx="3" stroke="#C9A84C" stroke-width="2"/><path d="M10 28 Q24 36 38 28" stroke="#8B1A1A" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M18 14 L30 14M18 20 L30 20" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="servico-info">
+            <h3 class="servico-nome">Corte + Barba</h3>
+            <p class="servico-desc">Combo completo com corte estilizado e barba modelada. Melhor custo-benefício.</p>
+            <span class="servico-preco">A partir de R$ 70</span>
+          </div>
+          <a href="https://wa.me/5541999598379?text=Quero%20agendar%20o%20combo%20Corte%20+%20Barba!" 
+             class="btn btn--service" target="_blank" rel="noopener">Agendar</a>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 20 Q24 8 40 20" stroke="#C9A84C" stroke-width="2" fill="none"/><path d="M14 22 L34 22" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round"/><ellipse cx="24" cy="30" rx="8" ry="4" stroke="#8B1A1A" stroke-width="1.5"/></svg>
+          </div>
+          <div class="servico-info">
+            <h3 class="servico-nome">Sobrancelha</h3>
+            <p class="servico-desc">Design e alinhamento de sobrancelha para um visual mais definido e moderno.</p>
+            <span class="servico-preco">A partir de R$ 20</span>
+          </div>
+          <a href="https://wa.me/5541999598379?text=Quero%20agendar%20Sobrancelha!" 
+             class="btn btn--service" target="_blank" rel="noopener">Agendar</a>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="20" r="10" stroke="#C9A84C" stroke-width="2"/><path d="M14 32 L10 42 M34 32 L38 42" stroke="#8B1A1A" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="20" r="4" fill="#C9A84C" opacity="0.4"/></svg>
+          </div>
+          <div class="servico-info">
+            <h3 class="servico-nome">Pigmentação</h3>
+            <p class="servico-desc">Técnica especializada para disfarçar falhas e uniformizar o visual da barba e cabelo.</p>
+            <span class="servico-preco">A partir de R$ 80</span>
+          </div>
+          <a href="https://wa.me/5541999598379?text=Quero%20saber%20mais%20sobre%20Pigmentação!" 
+             class="btn btn--service" target="_blank" rel="noopener">Agendar</a>
+        </div>
+
+        <div class="servico-card">
+          <div class="servico-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 36 L16 20 L24 32 L32 16 L40 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M6 38 L42 38" stroke="#8B1A1A" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="servico-info">
+            <h3 class="servico-nome">Acabamentos</h3>
+            <p class="servico-desc">Finalização com navalhinha, produtos premium e detalhes que fazem a diferença.</p>
+            <span class="servico-preco">A partir de R$ 15</span>
+          </div>
+          <a href="https://wa.me/5541999598379?text=Quero%20agendar%20Acabamentos!" 
+             class="btn btn--service" target="_blank" rel="noopener">Agendar</a>
+        </div>
+
+      </div>
+      <div class="servicos-cta">
+        <p>Dúvidas sobre qual serviço escolher? Fale conosco!</p>
+        <a href="https://wa.me/5541999598379?text=Olá!%20Quero%20tirar%20dúvidas%20sobre%20os%20serviços." 
+           class="btn btn--primary btn--lg" target="_blank" rel="noopener">Consultar pelo WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERIA ===== -->
+  <section class="galeria section" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Nossa Arte</div>
+        <h2 class="section-title">Galeria de <em>Estilos</em></h2>
+        <p class="section-desc">Cada corte é uma obra de arte. Veja alguns dos nossos trabalhos.</p>
+      </div>
+      <div class="galeria-grid">
+        <div class="galeria-item galeria-item--tall">
+          <div class="galeria-placeholder" data-label="Degradê Clássico">
+            <div class="galeria-inner">
+              <span class="galeria-emoji">✂</span>
+              <span class="galeria-tag">Degradê Clássico</span>
+            </div>
+          </div>
+          <div class="galeria-overlay">
+            <a href="https://wa.me/5541999598379?text=Quero%20esse%20estilo!" class="btn btn--ghost btn--sm" target="_blank">Quero esse estilo</a>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <div class="galeria-placeholder" data-label="Barba Modelada">
+            <div class="galeria-inner">
+              <span class="galeria-emoji">🪒</span>
+              <span class="galeria-tag">Barba Modelada</span>
+            </div>
+          </div>
+          <div class="galeria-overlay">
+            <a href="https://wa.me/5541999598379?text=Quero%20esse%20estilo%20de%20barba!" class="btn btn--ghost btn--sm" target="_blank">Quero esse estilo</a>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <div class="galeria-placeholder" data-label="Undercut Moderno">
+            <div class="galeria-inner">
+              <span class="galeria-emoji">💈</span>
+              <span class="galeria-tag">Undercut Moderno</span>
+            </div>
+          </div>
+          <div class="galeria-overlay">
+            <a href="https://wa.me/5541999598379?text=Quero%20o%20undercut%20moderno!" class="btn btn--ghost btn--sm" target="_blank">Quero esse estilo</a>
+          </div>
+        </div>
+        <div class="galeria-item galeria-item--wide">
+          <div class="galeria-placeholder" data-label="Fade Premium">
+            <div class="galeria-inner">
+              <span class="galeria-emoji">👑</span>
+              <span class="galeria-tag">Fade Premium</span>
+            </div>
+          </div>
+          <div class="galeria-overlay">
+            <a href="https://wa.me/5541999598379?text=Quero%20o%20fade%20premium!" class="btn btn--ghost btn--sm" target="_blank">Quero esse estilo</a>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <div class="galeria-placeholder" data-label="Navalhado Clássico">
+            <div class="galeria-inner">
+              <span class="galeria-emoji">⚔</span>
+              <span class="galeria-tag">Navalhado Clássico</span>
+            </div>
+          </div>
+          <div class="galeria-overlay">
+            <a href="https://wa.me/5541999598379?text=Quero%20o%20estilo%20navalhado!" class="btn btn--ghost btn--sm" target="_blank">Quero esse estilo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEPOIMENTOS ===== -->
+  <section class="depoimentos section" id="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Quem já foi</div>
+        <h2 class="section-title">O que nossos <em>imperadores</em> dizem</h2>
+      </div>
+      <div class="depoimentos-grid">
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-texto">"Melhor barbearia de Curitiba, sem dúvida. O atendimento é de outro nível, saí com o corte exatamente como queria. Ambiente incrível e profissionais talentosíssimos!"</p>
+          <div class="depo-autor">
+            <div class="depo-avatar">MR</div>
+            <div class="depo-info">
+              <span class="depo-nome">Marcos R.</span>
+              <span class="depo-cargo">Cliente há 3 anos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card depo-card--featured">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-texto">"Fui pela primeira vez e já sou fã. A barba ficou impecável, o barbeiro entendeu exatamente o que eu queria sem eu precisar explicar muito. Voltarei com certeza!"</p>
+          <div class="depo-autor">
+            <div class="depo-avatar">LS</div>
+            <div class="depo-info">
+              <span class="depo-nome">Lucas S.</span>
+              <span class="depo-cargo">Novo cliente</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-texto">"Ambiente sofisticado, equipe super atenciosa e resultado final perfeito. Fiz o combo corte + barba e saí me sentindo um imperador de verdade. Recomendo muito!"</p>
+          <div class="depo-autor">
+            <div class="depo-avatar">FO</div>
+            <div class="depo-info">
+              <span class="depo-nome">Felipe O.</span>
+              <span class="depo-cargo">Cliente assíduo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-texto">"Nunca fui tão bem atendido em uma barbearia. Desde o momento que entrei até sair, tudo foi perfeito. A pigmentação ficou excelente, muito natural!"</p>
+          <div class="depo-autor">
+            <div class="depo-avatar">RP</div>
+            <div class="depo-info">
+              <span class="depo-nome">Ricardo P.</span>
+              <span class="depo-cargo">Cliente há 1 ano</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="cta-banner-bg"></div>
+    <div class="container cta-banner-content">
+      <h2 class="cta-banner-title">Pronto para se tornar um <em>Imperador</em>?</h2>
+      <p class="cta-banner-sub">Agende agora mesmo e garanta seu horário. Atendimento rápido pelo WhatsApp.</p>
+      <a href="https://wa.me/5541999598379?text=Olá!%20Quero%20agendar%20meu%20horário%20na%20Barbearia%20Imperadores%20da%20Navalha!" 
+         class="btn btn--primary btn--xl" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Agendar Agora pelo WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== LOCALIZAÇÃO ===== -->
+  <section class="localizacao section" id="localizacao">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Onde estamos</div>
+        <h2 class="section-title">Nossa <em>Localização</em></h2>
+      </div>
+      <div class="localizacao-grid">
+        <div class="localizacao-info">
+          <div class="info-card">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4>Endereço</h4>
+              <p>R. João Dembinski, 3442<br />Cidade Industrial de Curitiba<br />Curitiba - PR, 81240-270</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h4>Horário de Funcionamento</h4>
+              <p>Segunda a Sábado: 09h – 20h<br />Domingo: 09h – 15h</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📱</div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p>(41) 9 9999-9999</p>
+            </div>
+          </div>
+          <div class="localizacao-btns">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=R.+João+Dembinski,+3442+Curitiba+PR" 
+               class="btn btn--primary" target="_blank" rel="noopener">Como Chegar</a>
+            <a href="https://wa.me/5541999598379?text=Olá!%20Gostaria%20de%20agendar." 
+               class="btn btn--ghost" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+          </div>
+        </div>
+        <div class="mapa-wrap">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3602.674!2d-49.3609!3d-25.4751!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce3d19d6f5f01%3A0x1234567890!2sR.+Jo%C3%A3o+Dembinski%2C+3442+-+Cidade+Industrial+de+Curitiba%2C+Curitiba+-+PR%2C+81240-270!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Localização Barbearia Imperadores da Navalha">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-top-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">✦</span>
+            <div class="logo-text">
+              <span class="logo-main">Imperadores</span>
+              <span class="logo-sub">da Navalha</span>
+            </div>
+          </div>
+          <p class="footer-tagline">Arte, precisão e elegância em cada navalha. Porque um imperador merece o melhor.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://wa.me/5541999598379" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Serviços</h5>
+          <ul>
+            <li><a href="https://wa.me/5541999598379?text=Quero%20agendar%20um%20Corte!" target="_blank">Corte Masculino</a></li>
+            <li><a href="https://wa.me/5541999598379?text=Quero%20agendar%20Barba!" target="_blank">Barba</a></li>
+            <li><a href="https://wa.me/5541999598379?text=Quero%20agendar%20Corte%20+%20Barba!" target="_blank">Corte + Barba</a></li>
+            <li><a href="https://wa.me/5541999598379?text=Quero%20agendar%20Sobrancelha!" target="_blank">Sobrancelha</a></li>
+            <li><a href="https://wa.me/5541999598379?text=Quero%20saber%20sobre%20Pigmentação!" target="_blank">Pigmentação</a></li>
+            <li><a href="https://wa.me/5541999598379?text=Quero%20agendar%20Acabamentos!" target="_blank">Acabamentos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Horários</h5>
+          <div class="horarios">
+            <div class="horario-row"><span>Seg – Sex</span><span class="horario-time">09h – 20h</span></div>
+            <div class="horario-row"><span>Sábado</span><span class="horario-time">09h – 20h</span></div>
+            <div class="horario-row"><span>Domingo</span><span class="horario-time">09h – 15h</span></div>
+          </div>
+          <a href="https://wa.me/5541999598379?text=Olá!%20Quero%20agendar." 
+             class="btn btn--primary footer-btn" target="_blank" rel="noopener">
+            Agendar pelo WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p>&copy; 2025 Barbearia Imperadores da Navalha. Todos os direitos reservados.</p>
+        <p>R. João Dembinski, 3442 – Cidade Industrial de Curitiba – PR</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
